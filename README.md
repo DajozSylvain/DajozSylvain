@@ -39,4 +39,4 @@ IaC ████░░░░░░░░░░░
 
 ## Projets en cours
 
-**Homelab** [ Kali linux, Metasploitable, Elastic Stack ]
+**Homelab** [ VM Kali linux, VM Metasploitable, Raspberry 5 Elastic Stack ]
