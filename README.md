@@ -18,7 +18,7 @@ les impasses, la méthodologie — pas seulement les commandes qui ont fonctionn
 
 | Date | Plateforme | Challenge | Catégorie | Writeup |
 |------|-----------|-----------|-----------|---------|
-
+|2026-12-26| HTB | Sherlocks CincoDeTiburon | DFIR | [Read](https://github.com/DajozSylvain/Write-Ups/blob/main/HTB/Sherlocks/CincoDeTiburon)|
 ## Compétences
 
 | Domaine | Outils / Concepts |
@@ -32,11 +32,22 @@ les impasses, la méthodologie — pas seulement les commandes qui ont fonctionn
 
 ## En cours d'apprentissage
 
-Cybersécurité ████████████░░░░
-Security of the Pipeline ███████░░░░░░░░░
-Security in the Pipeline ██████░░░░░░░░░░
-IaC ████░░░░░░░░░░░
+- Cybersécurité ████████████░░░░
+- Security of the Pipeline ███████░░░░░░░░░
+- Security in the Pipeline █████████░░░░░░░
+- IaC ████░░░░░░░░░░░
 
 ## Projets en cours
 
-**Homelab** [ VM Kali linux, VM Metasploitable, Raspberry 5 Elastic Stack ]
+### Homelab
+- VM Kali linux
+- VM Metasploitable
+
+### HomeSIEM
+- raspberry pi 5 Elastic Stack
+- Desktop Windows
+- Laptop Debian
+- Laptop MacOS
+- Smartphone Android
+- Tablet IOS
+- NAS Synology
