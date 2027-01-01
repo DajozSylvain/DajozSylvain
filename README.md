@@ -18,7 +18,8 @@ les impasses, la méthodologie — pas seulement les commandes qui ont fonctionn
 
 | Date | Plateforme | Challenge | Catégorie | Writeup |
 |------|-----------|-----------|-----------|---------|
-|2026-12-26| HTB | Sherlocks CincoDeTiburon | DFIR | [Read](https://github.com/DajozSylvain/Write-Ups/blob/main/HTB/Sherlocks/CincoDeTiburon)|
+|2026-12-26 | HTB | Sherlocks CincoDeTiburon | DFIR | [Read](https://github.com/DajozSylvain/Write-Ups/blob/main/HTB/Sherlocks/CincoDeTiburon) |
+|2027-01-01 | HDNA | Traversed | OWASP A01 | [Read](https://github.com/DajozSylvain/Write-Ups/blob/main/HDNA/Traversed.md) |
 ## Compétences
 
 | Domaine | Outils / Concepts |
